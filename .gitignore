@@ -1,0 +1,29 @@
+*.tar.gz
+*.zip
+*.7z
+*.rar
+.DS_Store
+__MACOSX/
+._*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+logs/
+cache/
+
+# Machine-specific server presets
+*.local.sh
+*.local.md
+
+# Credentials and other private configuration
+*.local.json
+.env
+.env.*
+!.env.example
+.ssh/
+*.pem
+*.key
+*.p12
+id_rsa*
+id_ed25519*
